@@ -1,0 +1,14 @@
+/* Ruled-paper style: navy ink with a red margin line */
+body { margin:0; font-family: Verdana, sans-serif; color:#1c2b4a; background:#eef2f7; line-height:1.6; }
+nav { background:#1c2b4a; padding:12px; display:flex; flex-wrap:wrap; gap:18px; justify-content:center; }
+nav a { color:#fff; text-decoration:none; }
+nav a.active { border-bottom:3px solid #e0565b; }
+main { max-width:700px; margin:24px auto; padding:24px; background:#fff; border-left:4px solid #e0565b; }
+h1, h2 { font-family: Georgia, serif; }
+table { width:100%; border-collapse:collapse; }
+th, td { text-align:left; padding:8px; border-bottom:1px solid #cbd5e4; overflow-wrap:anywhere; }
+label { display:block; margin-bottom:12px; }
+input, select, textarea { display:block; width:100%; box-sizing:border-box; padding:8px; font:inherit; }
+button { background:#1c2b4a; color:#fff; border:0; padding:10px 20px; font:inherit; cursor:pointer; }
+.toggle { cursor:pointer; }
+.error { color:#b3261e; font-size:.85em; }
